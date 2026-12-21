@@ -1,0 +1,34 @@
+{
+  "name": "hito-faceted-search",
+  "description": "HITO Faceted Search",
+  "main": "demo-controller.js",
+  "author": "Erkki Heino <erkki.heino@aalto.fi> (original bower demo), Konrad Höffner (adapted to npm and HITO)",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://github.com/hitontology/facetedbrowsing",
+  "keywords": [
+    "faceted search",
+    "faceted browsing",
+    "hito"
+  ],
+  "files": [
+    "demo-controller.js"
+  ],
+  "scripts": {},
+  "dependencies": {
+    "angular": "1",
+    "angular-ui-bootstrap": "2",
+    "angular-paging-sparql-service": "0.9",
+    "angular-spinner": "1",
+    "bootstrap": "5",
+    "chart.js": "4",
+    "checklist-model": "1",
+    "jquery": "4",
+    "lodash": "4",
+    "sparql-faceter": "1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hitontology/facetedbrowsing.git"
+  }
+}
