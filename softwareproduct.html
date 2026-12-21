@@ -8,6 +8,7 @@
 
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="node_modules/sparql-faceter/dist/semantic-faceted-search.css" />
+    <link rel="stylesheet" href="bootstrap5-compat.css" />
 
     <!-- Icons -->
     <link rel="apple-touch-icon-precomposed" sizes="144x144" href="hito-apple-touch.png" />
@@ -110,17 +111,18 @@
             </tr>-->
               </tbody>
             </table>
-            <div
+            <ul
               uib-pagination
               class="pagination-sm"
               max-size="10"
               boundary-links="true"
               rotate="false"
               total-items="vm.totalCount"
+              items-per-page="100"
               ng-model="vm.pageNo"
               ng-disabled="vm.isLoadingResults"
               ng-change="vm.getPage()"
-            ></div>
+            ></ul>
           </div>
         </div>
       </div>
@@ -132,16 +134,16 @@
       <a href="https://hitontology.eu/imprint/">HITO imprint</a>.
     </p>
     <script src="node_modules/jquery/dist/jquery.min.js"></script>
-    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="node_modules/lodash/lodash.min.js"></script>
     <script src="node_modules/angular/angular.js"></script>
-    <script src="node_modules/angular-bootstrap/ui-bootstrap-tpls.min.js"></script>
+    <script src="node_modules/angular-ui-bootstrap/dist/ui-bootstrap-tpls.js"></script>
     <script src="node_modules/angular-spinner/dist/angular-spinner.min.js"></script>
     <script src="node_modules/checklist-model/checklist-model.js"></script>
     <script src="node_modules/angular-paging-sparql-service/dist/sparql-service.js"></script>
+    <script src="node_modules/chart.js/dist/chart.umd.js"></script>
+    <script src="chart-adapter.js"></script>
     <script src="node_modules/sparql-faceter/dist/semantic-faceted-search.js"></script>
-    <script src="node_modules/chart.js/dist/Chart.js"></script>
-    <script src="node_modules/angular-chart.js/dist/angular-chart.js"></script>
 
     <script src="softwareproduct-service.js"></script>
     <script src="softwareproduct-controller.js"></script>
