@@ -1,11 +1,10 @@
 # syntax=docker/dockerfile:1
-FROM node
+FROM node AS build
 WORKDIR /facetedbrowsing
-COPY package.json .
-# cache mount won't be part of the image
-RUN --mount=type=cache,target=/facetedbrowsing/node_modules/ npm install && cp -r node_modules node_schmodules
+COPY package.json ./
+RUN --mount=type=cache,target=/root/.npm npm install
 
 FROM pierrezemb/gostatic
 WORKDIR /srv/http
-COPY --from=0 /facetedbrowsing/node_schmodules ./node_modules
+COPY --from=build /facetedbrowsing/node_modules ./node_modules
 COPY . .
