@@ -17,13 +17,13 @@
   "scripts": {},
   "dependencies": {
     "angular-bootstrap": "0.12",
-    "angular-chart.js": "1",
+    "angular-chart.js": "2",
     "angular-paging-sparql-service": "0.9",
     "angular-spinner": "1",
-    "bootstrap": "3",
-    "chart.js": "2",
+    "bootstrap": "5",
+    "chart.js": "4",
     "checklist-model": "1",
-    "jquery": "3",
+    "jquery": "4",
     "lodash": "4",
     "sparql-faceter": "1"
   },
